@@ -1,11 +1,12 @@
 {
+  "publisherPlace": null,
   "title": "Writing in Community: Relationship Building and Accountability in Knowledge Production",
-  "category": "Commentaries",
   "citationFormat": "Journal Article",
+  "category": "Commentaries",
   "authors": [
     {
-      "givenName": "Danilyn",
-      "familyName": "Rutherford"
+      "givenName": "",
+      "familyName": ""
     },
     {
       "givenName": "Jordi Armani Rivera",
@@ -14,11 +15,10 @@
   ],
   "editors": [],
   "containerTitle": "American Anthropologist",
+  "year": "2025",
   "publisher": null,
-  "publisherPlace": null,
   "volume": null,
   "issue": null,
   "pages": "1–20",
-  "year": "2025",
   "href": "https://doi.org/10.1111/aman.28070"
 }
