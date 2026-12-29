@@ -13,7 +13,12 @@
       "familyName": ""
     }
   ],
-  "editors": [],
+  "editors": [
+    {
+      "givenName": "Co-Authored with Jordi Armani Rivera Prince et al.",
+      "familyName": "Doe"
+    }
+  ],
   "containerTitle": "American Anthropologist",
   "year": "2025",
   "publisher": null,
